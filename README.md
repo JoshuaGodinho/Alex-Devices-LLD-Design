@@ -1,4 +1,4 @@
-# Alexa Devices: Low-Level Design
+# EchoBlueprint: Alexa Devices Low-Level Design
 
 An object-oriented design in Java for a family of Amazon Alexa devices (Echo Show, Echo Dot, Amazon Echo) with different input, output and power modes.
 
